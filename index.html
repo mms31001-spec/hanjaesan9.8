@@ -50,8 +50,10 @@
 
   /* ===== Home ===== */
   .homepage{min-height:calc(100vh - 90px);display:flex;align-items:center;padding-bottom:90px}
-  .homepage .name{font-size:clamp(32px,7vw,76px);font-weight:700;letter-spacing:-.02em;line-height:1.2;word-break:keep-all}
+  .homepage .name{font-size:clamp(32px,4.6vw,58px);font-weight:700;letter-spacing:-.02em;line-height:1.2;word-break:keep-all}
   .homepage .sub{margin-top:14px;font-size:clamp(20px,3vw,32px);font-weight:600;color:#3b4148;letter-spacing:-.01em}
+  .hero{width:100%;display:flex;align-items:center;justify-content:space-between;gap:32px}
+  .mascot{width:clamp(200px,24vw,280px);height:auto;flex:none;user-select:none;-webkit-user-drag:none}
   .home{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px 0}
   .home .inner{width:100%;max-width:1000px;text-align:center}
   .home .eyebrow{font-size:clamp(20px,3vw,30px);font-weight:500;color:#3b4148}
@@ -162,6 +164,8 @@
   .vclose:hover{opacity:1}
 
   @media (max-width:760px){
+    .hero{flex-direction:column-reverse;align-items:flex-start;gap:8px}
+    .mascot{width:180px;margin-left:-10px}
     .hgrid{grid-template-columns:repeat(2,1fr)}
     .ecards{grid-template-columns:1fr}
     .vgrid{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -198,9 +202,12 @@
 </div></header>
 
 <main class="wrap homepage">
-  <section id="home">
-    <h1 class="name">한재상 물리교육연구실</h1>
-    <div class="sub"><span class="hl">HJS</span> Physics Education Lab</div>
+  <section id="home" class="hero">
+    <div class="htext">
+      <h1 class="name">한재상 물리교육연구실</h1>
+      <div class="sub"><span class="hl">HJS</span> Physics Education Lab</div>
+    </div>
+    <img class="mascot" src="assets/yoram.png" alt="요람이 캐릭터" width="640" height="596">
   </section>
 </main>
 
