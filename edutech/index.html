@@ -76,6 +76,7 @@
   .fname{font-weight:700}
   .fsub{color:#3b4148;font-weight:600}
   .fcopy{color:var(--muted);margin-top:8px}
+  .fcopy.only{margin-top:0}
   .site-foot .contact{justify-content:flex-end}
 
   /* 연락처 줄 */
@@ -117,6 +118,7 @@
   .ethumb .zoom:hover img{transform:scale(1.03)}
   .efoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:12px}
   .ebtns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-left:auto}
+  button.ebtn{font-family:inherit;cursor:pointer}
   .ebtn{display:inline-flex;white-space:nowrap;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;
         background:rgba(255,255,255,.88);color:var(--text);font-size:16px;font-weight:700;border:1.5px solid #fff;
         box-shadow:0 4px 14px rgba(0,0,0,.12);transition:background .2s,color .2s}
@@ -229,6 +231,7 @@
           <div class="efoot">
             <p class="meta">2026 · 저작권 등록 · 에듀집 등록</p>
             <div class="ebtns">
+              <button class="ebtn lbopen" type="button" data-full="../assets/org.png" aria-label="세상의 모든 물리학 실험 운영 조직도 보기">운영 조직도</button>
               <a class="ebtn run" href="https://www.semomul.kr" target="_blank" rel="noopener">실행하기 ▶</a>
             </div>
           </div>
@@ -290,7 +293,7 @@
   // 사진 누르면 크게 보기
   const lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg'), lbx = document.getElementById('lbx');
   let lastZoom = null;
-  document.querySelectorAll('.zoom').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.zoom, .lbopen').forEach(b => b.addEventListener('click', () => {
     lastZoom = b; lbimg.src = b.dataset.full; lbimg.alt = b.getAttribute('aria-label') || '';
     lb.classList.add('open'); document.body.style.overflow = 'hidden'; lbx.focus();
   }));
