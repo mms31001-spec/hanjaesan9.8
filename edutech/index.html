@@ -119,7 +119,7 @@
   .efoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:12px}
   .ebtns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-left:auto}
   button.ebtn{font-family:inherit;cursor:pointer}
-  .ebtn{display:inline-flex;white-space:nowrap;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;
+  .ebtn{display:inline-flex;white-space:nowrap;line-height:1.2;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;
         background:rgba(255,255,255,.88);color:var(--text);font-size:16px;font-weight:700;border:1.5px solid #fff;
         box-shadow:0 4px 14px rgba(0,0,0,.12);transition:background .2s,color .2s}
   .ebtn.run{background:var(--teal-dark);color:#fff;border-color:var(--teal-dark)}
@@ -202,7 +202,7 @@
     .hbtn{min-height:76px}
     .hbtn.main{min-height:88px}
   }
-  @media (max-width:380px){ nav a{padding:8px 4px} }
+  @media (max-width:380px){ nav a{padding:8px 4px} .ebtn{padding:0 10px} }
 </style>
 </head>
 <body>
@@ -231,6 +231,7 @@
           <div class="efoot">
             <p class="meta">2026 · 저작권 등록 · 에듀집 등록</p>
             <div class="ebtns">
+              <a class="ebtn" href="../assets/semomul_guide.pdf" target="_blank" rel="noopener">안내서</a>
               <button class="ebtn lbopen" type="button" data-full="../assets/org.png" aria-label="세상의 모든 물리학 실험 운영 조직도 보기">운영 조직도</button>
               <a class="ebtn run" href="https://www.semomul.kr" target="_blank" rel="noopener">실행하기 ▶</a>
             </div>
