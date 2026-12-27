@@ -7,6 +7,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="한재상 물리교육연구실">
+<meta property="og:description" content="HJS Physics Education Lab · 물리교육 연구와 개발">
+<meta property="og:url" content="https://hjs.semomul.kr/">
+<meta property="og:image" content="https://hjs.semomul.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -219,6 +227,20 @@
   @media (max-width:760px){ .logo .lname{display:none} }
   @media (max-width:560px){ header .wrap{justify-content:space-between;height:58px} .logo img{height:30px} header nav{gap:0} header nav a{padding:10px 7px} header nav a.active::after{left:7px;right:7px} .ptitle{margin-top:36px} }
   @media (max-width:380px){ header nav a{padding:10px 5px} header nav a.active::after{left:5px;right:5px} }
+  /* home banner */
+  main.wrap.homepage{max-width:none}
+  main.homepage{display:flex;flex-direction:column;align-items:center;justify-content:center;max-width:none;padding:20px 40px 24px}
+  .phome{width:100%;display:flex;flex-direction:column;align-items:center}
+  .ptitle-home{text-align:center;margin-bottom:16px}
+  .homepage .name{font-size:clamp(26px,3vw,38px)}
+  .homepage .sub{margin-top:4px;font-size:clamp(17px,1.8vw,22px)}
+  .bwrap{display:inline-block;padding:14px;max-width:100%}
+  .bwrap picture{display:block}
+  .banner{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100svh - 72px - 108px - 44px - 28px - 96px);border-radius:12px}
+  @media (max-width:900px){ main.homepage{padding-left:24px;padding-right:24px} }
+  @media (orientation:portrait){ .banner{max-height:calc(100svh - 60px - 190px - 44px - 28px - 96px)} }
+  @media (orientation:portrait) and (max-width:560px){ main.homepage{padding:20px 16px 24px} .bwrap{padding:12px} .banner{max-height:none} .ptitle-home{margin-bottom:12px} }
+  @media (orientation:landscape) and (max-height:560px){ main.homepage{padding-top:10px;padding-bottom:14px} .bwrap{padding:10px} .banner{max-height:calc(100svh - 60px - 28px - 20px - 70px)} }
   /* edge-aligned header/footer + larger header text */
   header .wrap,.site-foot .wrap{max-width:none;padding-left:40px;padding-right:40px}
   main.wrap{max-width:1248px}
@@ -245,12 +267,12 @@
 </div></header>
 
 <main class="wrap homepage">
-  <section id="home" class="hero">
-    <div class="htext">
+  <section id="home" class="phome">
+    <div class="ptitle-home">
       <h1 class="name"><span class="hl">한재상</span> 물리교육연구실</h1>
       <div class="sub"><span class="hl">HJS</span> Physics Education Lab</div>
     </div>
-    <img class="mascot" src="assets/mascot.png" alt="한재상 물리교육연구실 캐릭터" width="640" height="596">
+    <div class="bwrap glass"><picture><source media="(orientation:portrait)" srcset="assets/main-m.jpg" width="900" height="900"><img class="banner" src="assets/main.jpg" alt="흑람이가 밤늦게 연구실 책상에서 노트북과 공책으로 연구하는 그림" width="1731" height="909"></picture></div>
   </section>
 </main>
 
